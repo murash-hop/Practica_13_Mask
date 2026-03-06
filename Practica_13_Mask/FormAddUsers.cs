@@ -8,7 +8,7 @@ using System.Text;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using Practica_13_Mask.DBContext;
+using Practica_13_Mask.Model;
 
 namespace Practica_13_Mask
 {
@@ -27,7 +27,7 @@ namespace Practica_13_Mask
 
         private void ButtonAdd_Click(object sender, EventArgs e)
         {
-            Regex reg = new Regex(@"^[A-ZO-9._%+-]+\.[A-Z]{2,6}$", RegexOptions.IgnoreCase);
+            Regex reg = new Regex(@"^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,6}$", RegexOptions.IgnoreCase);
             if (!reg.IsMatch(emailTextBox.Text))
             {
                 MessageBox.Show("Почта не соответсвует требованиям!");

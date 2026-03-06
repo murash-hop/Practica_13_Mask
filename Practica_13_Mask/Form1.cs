@@ -7,7 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using Practica_13_Mask.DBContext;
+using Practica_13_Mask.Model;
 
 namespace Practica_13_Mask
 {

@@ -1,4 +1,4 @@
-namespace Practica_13_Mask.DBContext
+namespace Practica_13_Mask.Model
 {
     using System;
     using System.Collections.Generic;
@@ -17,12 +17,21 @@ namespace Practica_13_Mask.DBContext
         public string Password { get; set; }
 
         [StringLength(50)]
+        public string Phone { get; set; }
+
+        [StringLength(50)]
+        public string Email { get; set; }
+
+        [StringLength(50)]
         public string First_Name { get; set; }
 
         [StringLength(50)]
         public string Second_Name { get; set; }
 
         public string Pictures { get; set; }
+
+        [StringLength(10)]
+        public string Gender { get; set; }
 
         public int? RoleID { get; set; }
 

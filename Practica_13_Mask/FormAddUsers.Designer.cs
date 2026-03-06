@@ -1,4 +1,5 @@
-﻿namespace Practica_13_Mask
+﻿
+namespace Practica_13_Mask
 {
     partial class FormAddUsers
     {
@@ -255,7 +256,7 @@
             // 
             // BindingSourceRole
             // 
-            this.BindingSourceRole.DataSource = typeof(Practica_13_Mask.DBContext.Roles);
+            this.BindingSourceRole.DataSource = typeof(Practica_13_Mask.Model.Roles);
             // 
             // PhonemaskedTextBox
             // 

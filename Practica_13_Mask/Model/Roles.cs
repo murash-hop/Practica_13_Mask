@@ -1,4 +1,4 @@
-namespace Practica_13_Mask.DBContext
+namespace Practica_13_Mask.Model
 {
     using System;
     using System.Collections.Generic;
